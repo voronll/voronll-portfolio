@@ -29,10 +29,16 @@
   "experience": {
     "title": "Experiência profissional",
     "items": {
+      "docato": {
+        "company": "Docato",
+        "role": "Desenvolvedor RPA Júnior",
+        "period": "Junho/2026 – Atual",
+        "description": "Responsável pela sustentação de automações RPA em produção, com investigação de falhas, consultas ao banco e PRs de correção, além do monitoramento de aplicações de IA operadas via filas.\n\n• Responsável por mais de 10 automações (Python e Playwright), resolvendo em média 4 tickets por dia com investigação em produção, consultas ao banco e PRs de correção.\n\n• Reformulei os logs para não-devs e corrigi informações erradas, separando falha interna do robô de dado faltante e direcionando cada erro à equipe certa.\n\n• Monitoro diariamente apps de IA (extração, interpretação e compressão de documentos, LLMs) operados via RabbitMQ, analisando logs e consumo de tokens."
+      },
       "calpar": {
         "company": "CALPAR",
         "role": "Desenvolvedor Front End",
-        "period": "Setembro/2025 – Atual",
+        "period": "Setembro/2025 – Junho/2026",
         "description": "Responsável por todo o ciclo de vida do front-end de um sistema de gestão logística de grande porte, atuando de forma autônoma em desenvolvimento, manutenção, arquitetura e documentação técnica.\n\n• Implementei um sistema de notificações em tempo real traduzindo uma arquitetura WebSocket do back-end para uma experiência fluida no front-end.\n\n• Mantive um sistema de autenticação multi-perfil com OTP via WhatsApp e tokens específicos por tipo de usuário, garantindo segurança e estabilidade em produção.\n\n• Gerenciei a atualização de versão do Node.js em ambiente de produção sem interrupção de serviço, incluindo controle granular de branches e sub-branches no Git.\n\n• Reestruturei a documentação técnica do projeto com Docusaurus, mantendo notas de atualização de UI e READMEs sempre sincronizados com as entregas.\n\n• Realizei entregas incrementais semanais diretamente em produção, sendo o único responsável por decisões de arquitetura e qualidade do front-end."
       },
       "unimed": {

@@ -29,10 +29,16 @@
   "experience": {
     "title": "Professional experience",
     "items": {
+      "docato": {
+        "company": "Docato",
+        "role": "RPA Developer (Junior)",
+        "period": "Jun 2026 – Present",
+        "description": "Maintaining RPA automations in production, from debugging failures and querying databases to shipping fix PRs, plus monitoring AI applications that run through message queues.\n\n• Owner of 10+ automations (Python and Playwright) for a large retail client, resolving ~4 tickets/day via production debugging, database queries and fix PRs.\n\n• Reworked logs for non-developers and fixed wrong error messages, separating robot failures from missing input data and routing each error to the right team.\n\n• Daily monitoring of AI apps (document extraction, interpretation and compression, LLMs) run through RabbitMQ queues, analyzing logs and token costs."
+      },
       "calpar": {
         "company": "CALPAR",
         "role": "Frontend Developer",
-        "period": "Sep 2025 – Present",
+        "period": "Sep 2025 – Jun 2026",
         "description": "Solely responsible for the entire front end lifecycle of a large-scale logistics management system, working autonomously across development, maintenance, architecture, and technical documentation.\n\n• Built a real-time notification system by translating a WebSocket back-end architecture into a seamless front-end experience.\n\n• Maintained a multi-profile authentication system with OTP via WhatsApp and user-type-specific tokens, ensuring security and stability in production.\n\n• Managed a Node.js version upgrade in a production environment with zero service disruption, including granular Git branch and sub-branch control.\n\n• Restructured the project's technical documentation using Docusaurus, keeping UI changelogs and READMEs consistently up to date with each release.\n\n• Delivered weekly incremental updates directly to production as the sole owner of all front-end architecture and quality decisions."
       },
       "unimed": {

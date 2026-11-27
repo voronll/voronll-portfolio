@@ -3,10 +3,15 @@ import { GlassCard } from "@/components/ui/GlassCard";
 import GithubLogoIcon from "@/components/icons/github";
 import LinkedinLogoIcon from "@/components/icons/linkedin";
 import InstagramLogoIcon from "@/components/icons/instagram";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import type { Locale } from "@/i18n/routing";
+
+const CV_URL: Record<Locale, string> = {
+  "pt-BR": "/resume_ptbr.pdf",
+  "en-US": "/resume_en.pdf",
+};
 
 const HERO = {
-  cvUrl: "/curriculo.pdf",
   photo: "/images/hero-wbg.png",
   linkedinUrl: "https://www.linkedin.com/in/eduardobachosky/",
   githubUrl: "https://github.com/voronll",
@@ -18,6 +23,7 @@ const iconClassName = "text-foreground hover:text-(--muted) transition-colors";
 
 export function Hero() {
   const t = useTranslations();
+  const cvUrl = CV_URL[useLocale() as Locale];
 
   return (
     <GlassCard strong className="group p-8 sm:p-10 flex flex-col items-center text-center w-full max-w-[24rem] mx-auto">
@@ -51,7 +57,7 @@ export function Hero() {
       </div>
 
       <div className="w-full">
-        <Button href={HERO.cvUrl} variant="secondary" download className="w-full justify-center">
+        <Button href={cvUrl} variant="secondary" download className="w-full justify-center">
           {t("hero.downloadCv")}
         </Button>
       </div>

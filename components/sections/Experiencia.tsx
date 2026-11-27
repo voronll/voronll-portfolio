@@ -30,6 +30,13 @@ export type ExperienciaItem = {
 
 const EXPERIENCIA: ExperienciaItem[] = [
   {
+    id: "0",
+    empresaKey: "experience.items.docato.company",
+    cargoKey: "experience.items.docato.role",
+    periodoKey: "experience.items.docato.period",
+    descricaoKey: "experience.items.docato.description",
+  },
+  {
     id: "1",
     empresaKey: "experience.items.calpar.company",
     cargoKey: "experience.items.calpar.role",

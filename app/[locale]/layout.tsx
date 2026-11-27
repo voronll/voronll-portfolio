@@ -5,6 +5,8 @@ import { getMessages, setRequestLocale } from "next-intl/server";
 import { locales, type Locale } from "@/i18n/routing";
 import { SiteHeader } from "@/components/SiteHeader";
 
+const SITE_URL = "https://voronll-portfolio.vercel.app";
+
 function isLocale(value: string): value is Locale {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   return (locales as readonly any[]).includes(value);
@@ -26,14 +28,36 @@ export async function generateMetadata({
     meta?: { title?: string; description?: string };
   };
 
+  const title = messages.meta?.title ?? "Portfolio";
+  const description = messages.meta?.description;
+
   return {
-    title: messages.meta?.title ?? "Portfolio",
-    description: messages.meta?.description,
+    metadataBase: new URL(SITE_URL),
+    title,
+    description,
     alternates: {
+      canonical: `/${locale}`,
       languages: {
         "pt-BR": "/pt-BR",
         "en-US": "/en-US",
       },
+    },
+    // og:image vem de ./opengraph-image.tsx (convenção de arquivo do Next)
+    openGraph: {
+      type: "website",
+      url: `/${locale}`,
+      siteName: "Eduardo Bachosky",
+      title,
+      description,
+      locale: locale.replace("-", "_"),
+      alternateLocale: locales
+        .filter((l) => l !== locale)
+        .map((l) => l.replace("-", "_")),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
     },
   };
 }
