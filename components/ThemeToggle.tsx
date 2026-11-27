@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 import { useTheme } from "next-themes";
 import { useTranslations } from "next-intl";
 
@@ -50,12 +50,13 @@ function MoonIcon({ className }: { className?: string }) {
   );
 }
 
+// true no cliente, false no SSR/hidratação — evita mismatch sem setState em effect
+const noopSubscribe = () => () => {};
+
 export function ThemeToggle() {
   const { theme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
+  const mounted = useSyncExternalStore(noopSubscribe, () => true, () => false);
   const t = useTranslations();
-
-  useEffect(() => setMounted(true), []);
 
   const isDark = mounted ? theme === "dark" : true;
   const nextTheme = isDark ? "light" : "dark";
